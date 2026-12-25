@@ -1,0 +1,38 @@
+/* To use 'Inter' fonts on webpage */
+:root { font-family: 'Inter', sans-serif; }
+@supports (font-variation-settings: normal) {
+  :root { font-family: 'Inter var', sans-serif; }
+}
+
+/* Styles */
+h1 {
+	font-family: Pacifico, Sans-serif;
+	background-color: #00ff0080;
+	padding: 10px;
+	border: 10px;
+	border-style: groove;
+	border-color: black;
+	margin: auto;
+}
+
+.title {
+	text-align: center;
+	color: slateblue;
+}
+
+p {
+	font-family: Inter;
+}
+
+.recipes {
+	margin: 10px;
+	background-color: linen;
+	border-style: dashed;
+	text-align: center;
+}
+
+ul.list {
+	display: inline-block;
+	text-align: left;
+}
+
